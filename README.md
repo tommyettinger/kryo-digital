@@ -5,10 +5,15 @@ Kryo 5.x support for classes from [digital](https://github.com/tommyettinger/dig
 
 Use JitPack.io as your repository (which gdx-liftoff projects already can do) and depend on:
 ```
-implementation "com.github.tommyettinger:kryo-digital:0.10.2.2"
+implementation "com.github.tommyettinger:kryo-digital:0.10.3.2"
 ```
 
 This depends on Kryo 5.6.2 .
+
+## Usage
+
+See [the one test class](src/test/java/com/github/tommyettinger/kryo/digital/DigitalTest.java) that tests each of the
+Serializer classes here.
 
 ## Older Versions
 
