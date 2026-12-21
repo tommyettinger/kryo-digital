@@ -5,10 +5,10 @@ Kryo 5.x support for classes from [digital](https://github.com/tommyettinger/dig
 
 Use JitPack.io as your repository (which gdx-liftoff projects already can do) and depend on:
 ```
-implementation "com.github.tommyettinger:kryo-digital:0.10.3.3"
+implementation "com.github.tommyettinger:kryo-digital:0.10.4.3"
 ```
 
-This depends on Kryo 5.7.1 .
+This depends on Kryo 5.7.1 and digital 0.10.4 .
 
 ## Usage
 
